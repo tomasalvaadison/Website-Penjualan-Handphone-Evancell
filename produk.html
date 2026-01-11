@@ -1,4 +1,28 @@
-<?php include 'header.php'; ?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produk - Toko Evancell</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="app.js"></script>
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1 class="logo">Toko Evancell</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="produk.html">Produk</a></li>
+                <li><a href="about.html">Tentang Kami</a></li>
+                <li><a href="saran.html">Saran</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
 <main>
     <section id="products" class="products">
         <div class="container">
@@ -26,11 +50,22 @@
                     <!-- Keranjang belanja akan dimuat dari JavaScript -->
                 </tbody>
             </table>
+
             <div class="cart-summary">
                 <p>Total Belanja: <span id="cart-total">Rp 0</span></p>
-                <button id="checkout-button">Checkout via WhatsApp (Toko Evancell)</button>
+                <button id="checkout-button">
+                    Checkout via WhatsApp (Toko Evancell)
+                </button>
             </div>
         </div>
     </section>
 </main>
-<?php include 'footer.php'; ?>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2025 Toko Evancell. Semua Hak Dilindungi.</p>
+    </div>
+</footer>
+
+</body>
+</html>
